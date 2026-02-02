@@ -1,0 +1,34 @@
+{
+  "name": "godwhaletracker",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@ctxprotocol/sdk": "latest",
+    "@modelcontextprotocol/sdk": "latest",
+    "@tensorflow/tfjs": "latest",
+    "@tensorflow/tfjs-node": "latest",
+    "axios": "latest",
+    "dotenv": "latest",
+    "ethers": "latest",
+    "express": "latest",
+    "express-rate-limit": "latest",
+    "jose": "^6.1.3",
+    "lodash": "latest",
+    "node-cache": "latest",
+    "winston": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/express": "latest",
+    "@types/lodash": "latest",
+    "@types/node": "latest",
+    "@types/winston": "latest"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
